@@ -1,0 +1,342 @@
+{
+  "02RnyqahtvdTlx50": {
+    "nome": "Martelo Leve",
+    "srd": "XVK6TOL4sGItssAE",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "1P68NKEP27KvBy08": {
+    "nome": "Cota de Malha Parcial",
+    "srd": "p2zChy24ZJdVqMSH",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "2J0mvuVsDVKy23iA": {
+    "nome": "Machadinha",
+    "srd": "eO7Fbv5WBk5zvGOc",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "2ccGNSiSAdEC8CZu": {
+    "nome": "Mapa da Cidade onde Cresceu",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "3OEjMfXlFlLUN35G": {
+    "nome": "Lembrança de um Admirador",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "5MGYAmmylhQGo7Hy": {
+    "nome": "Estrepes (saco)",
+    "srd": "8tvhh5wqG5FRh3Sf",
+    "metodo": "original",
+    "manterTexto": false
+  },
+  "5W5yp35HwlICbMFU": {
+    "nome": "Conjunto de jogo de Três Dragões",
+    "srd": "YwlHI3BVJapz4a3E",
+    "metodo": "adaptado",
+    "manterTexto": false
+  },
+  "6qe6vaPOdjjwU6kJ": {
+    "nome": "Rapieira",
+    "imagem": "modules/jogador-completao-5e/images/rapieira.webp"
+  },
+  "7wJVqWE8MToT5SII": {
+    "nome": "Cota de Malha",
+    "srd": "rLMflzmxpe8JGTOA",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "8RqYpp7KqCT3ZqlA": {
+    "nome": "Paramento Litúrgico (Vestimentas)",
+    "srd": "irtqrzaUCeshmTZp",
+    "metodo": "corrigido",
+    "manterTexto": false
+  },
+  "9WVv9vR8J7wuiqFB": {
+    "nome": "Adaga",
+    "srd": "0E565kQUBmndJ1a2",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "A8QmTMXTNvOgvVnK": {
+    "nome": "Cota de Talas",
+    "srd": "cKpJmsJmU8YaiuqG",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "B9FRqgYOfarSsZWX": {
+    "nome": "Azagaia",
+    "srd": "DWLMnODrnHn8IbAG",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "BPXZ11M5sDgYiVm4": {
+    "nome": "Arco Curto",
+    "srd": "GJv6WkD7D2J6rP6M",
+    "metodo": "corrigido",
+    "manterTexto": false
+  },
+  "C5HncGNCXiaQ4Qxk": {
+    "nome": "Pergaminhos de Estudo",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "CAq0uw9eqItxXdWM": {
+    "nome": "Machadinha",
+    "srd": "eO7Fbv5WBk5zvGOc",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "CZRhB3pt9FvUeZSo": {
+    "nome": "Armadura de Placas Parcial",
+    "srd": "vsgmACFYINloIdPm",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "DpclZEHgoJOLbzjv": {
+    "nome": "Armadura Acolchoada",
+    "srd": "GtKV1b5uqFQqpEni",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "GfYxyHQc3l4wAfxD": {
+    "nome": "Totem",
+    "srd": "PGL6aaM0wE5h0VN5",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "ItDLj8swGVcK1GCE": {
+    "nome": "Bilhas/Esferas de Metal (saco)",
+    "srd": "3YSUIp4eFo26YxJr",
+    "metodo": "original",
+    "manterTexto": false
+  },
+  "Jj15qwFReRTEV9JC": {
+    "nome": "Azagaia",
+    "srd": "DWLMnODrnHn8IbAG",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "K0yjSbfdqovs5iyD": {
+    "nome": "Carta de Apresentação da Guilda",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "M8myjQBHIFn1N9vb": {
+    "nome": "Lembrança dos Pais",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "MuwFKEVXJjA3E854": {
+    "nome": "Lança",
+    "srd": "OG4nBBydvmfWYXIk",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "R7ajrHCHgYzUcEdn": {
+    "nome": "Estojo de Virotes de Besta",
+    "srd": "eJtPBiZtr2pp6ynt",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "RBgAJl4JdMGjhHcn": {
+    "nome": "Bordão/Bastão",
+    "srd": "g2dWN7PQiMRYWzyk",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "TN5gnFMBVjlwl3ir": {
+    "nome": "Livro de Magia/Grimório",
+    "srd": "LBajgahniRJbAgDr",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "UfthTvghIdJgv2wt": {
+    "nome": "Gibão de Peles",
+    "srd": "n1V07puo0RQxPGuF",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "WbZSPQtBPgfYqN8x": {
+    "nome": "Virote de Besta",
+    "srd": "SItCnYBqhzqBoaWG",
+    "metodo": "original",
+    "manterTexto": false
+  },
+  "ZL0sOIRbM3igKVK6": {
+    "nome": "Trinket",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "original",
+    "manterTexto": false
+  },
+  "ZnECGznGtzHRDizF": {
+    "nome": "Armadura de Couro",
+    "srd": "WwdpHLXGX5r8uZu5",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "aS5BFHyK3qNP4T7y": {
+    "nome": "Aljava",
+    "srd": "4MtQKPn9qMWCFjDA",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "bqqQzWI9UvVB1IKr": {
+    "nome": "Armadura de Couro Batido",
+    "srd": "TIV3B1vbrVHIhQAm",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "dDAomn1bLaQfOG4q": {
+    "nome": "Clava",
+    "srd": "nfIRTECQIG81CvM4",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "gFjoLcanrHMYjYB6": {
+    "nome": "Foice",
+    "srd": "i4NeNZ30ycwPDHMx",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "ghuJj50vbaEOI7au": {
+    "nome": "Ataque Desarmado",
+    "srd": "GsuvwoekKZatfKwF",
+    "metodo": "corrigido",
+    "manterTexto": true
+  },
+  "hbo0jsmxpsnC05k6": {
+    "nome": "Clava Grande",
+    "srd": "QRCsxkCwWNwswL9o",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "hgSBGslut9T6KJYl": {
+    "nome": "Roupa de Ladrão",
+    "srd": "8RXjiddJ6VGyE7vB",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "j6haGs9bYqtoKDmZ": {
+    "nome": "Martelo Leve",
+    "srd": "XVK6TOL4sGItssAE",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "jjfWj3ylWfCTTi7R": {
+    "nome": "Unarmed Strike (Monk)",
+    "srd": "GsuvwoekKZatfKwF",
+    "metodo": "adaptado",
+    "manterTexto": false
+  },
+  "m6JmFHRhERpmyps7": {
+    "nome": "Lorica de Escamas",
+    "srd": "XmnlF5fgIO3tg6TG",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "mxdtPHjISNI94sDu": {
+    "nome": "Algibeira (balas de funda/dardos de zarabatana)",
+    "srd": "9bWTRRDym06PzSAf",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "pJo4pqSxCyqfIdgE": {
+    "nome": "Lança",
+    "srd": "OG4nBBydvmfWYXIk",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "pKKHD6YFmgeaL5n4": {
+    "nome": "Adaga",
+    "srd": "0E565kQUBmndJ1a2",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "pg7hYEIfSoBjN0X9": {
+    "nome": "Bastão/Bordão",
+    "srd": "g2dWN7PQiMRYWzyk",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "pvqKH0Hv5k6kXFG3": {
+    "nome": "Maça",
+    "srd": "Ajyq6nGwF7FtLhDQ",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "qoC2rJLZxOw5IYDd": {
+    "nome": "Conjunto de Xadrez de Dragão",
+    "srd": "23y8FvWKf9YLcnBL",
+    "metodo": "adaptado",
+    "manterTexto": false
+  },
+  "qqi4D5l8MSa3eZTY": {
+    "nome": "Troféu Animal",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "s6298CWLSL3yUH6Q": {
+    "nome": "Ferramentas de Trapaceiro",
+    "srd": "vpenjFjUyEBLLlUc",
+    "metodo": "adaptado",
+    "manterTexto": true
+  },
+  "tK9LXZEN77QJKySa": {
+    "nome": "Peitoral Couraçado",
+    "srd": "SK2HATQ4abKUlV8i",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "tY9vIgFoEj07m4vS": {
+    "nome": "Bolsa de Componentes de Magia",
+    "srd": "eZGmdOhaTWMicXPW",
+    "metodo": "corrigido",
+    "manterTexto": false
+  },
+  "vW46eGkcFq7RxCvf": {
+    "nome": "Armadura de Placas",
+    "srd": "OjkIqlW2UpgFcjZa",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "xZqSvMGbJ3ZIhVDY": {
+    "nome": "Escudo",
+    "srd": "sSs3hSzkKBMNBgTs",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "yDqs1N1uWxBJ3vmK": {
+    "nome": "Algibeira",
+    "srd": "9bWTRRDym06PzSAf",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "yt1ZOEwyoZjA6DF0": {
+    "nome": "Aljava",
+    "srd": "4MtQKPn9qMWCFjDA",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "z5HuIqt3N5eHwt9s": {
+    "nome": "Alaúde",
+    "srd": "qBydtUUIkv520DT7",
+    "metodo": "original",
+    "manterTexto": true
+  },
+  "z7pMUO123yK9Dq5r": {
+    "nome": "Cota de Anéis",
+    "srd": "nsXZejlmgalj4he9",
+    "metodo": "original",
+    "manterTexto": true
+  }
+}

@@ -1,0 +1,1997 @@
+{
+  "01jkTVYaxNGgIx5C": {
+    "name": "Relicário",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 1.0
+  },
+  "02RnyqahtvdTlx50": {
+    "name": "Martelo Leve",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d4",
+    "damageType": "bludgeoning",
+    "properties": [
+      "lgt",
+      "thr"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "cost": "2gp",
+    "kg": 1.0,
+    "art": {
+      "id": "phbwepLightHamme",
+      "path": "icons/weapons/hammers/shorthammer-double-stone-engraved.webp"
+    }
+  },
+  "0b5IZokAD2tOmOVx": {
+    "name": "Roupas Comuns",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 1.5
+  },
+  "0iKdOzItPepneUI0": {
+    "name": "Cajado",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 2.0
+  },
+  "0ndwV9Izu5ElNBPC": {
+    "name": "Saco de Dormir",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 3.5
+  },
+  "0s0kRIsJd3XrtfIw": {
+    "name": "Balize/Poste/Vara",
+    "page": "150",
+    "cost": "5cp",
+    "kg": 3.5
+  },
+  "1FbwVKEBuhl1Ixn6": {
+    "name": "Apito Sinalizador",
+    "page": "150",
+    "cost": "5cp",
+    "kg": 0.0
+  },
+  "1KevM9EBdY1B85YD": {
+    "name": "Vela",
+    "page": "150",
+    "cost": "1cp",
+    "kg": 0.0
+  },
+  "1P68NKEP27KvBy08": {
+    "name": "Cota de Malha Parcial",
+    "page": "145",
+    "armor": "medium",
+    "ac": 13,
+    "strength": 0,
+    "stealth": false,
+    "cost": "50gp",
+    "kg": 10.0
+  },
+  "1S7M9Jr1n9s8CKhh": {
+    "name": "Besta Pesada",
+    "page": "149",
+    "weapon": "martialR",
+    "damage": "1d10",
+    "damageType": "piercing",
+    "properties": [
+      "amm",
+      "hvy",
+      "lod",
+      "two"
+    ],
+    "range": [
+      30.0,
+      120.0
+    ],
+    "cost": "50gp",
+    "kg": 9.0
+  },
+  "1UeZFqNHw00X31pr": {
+    "name": "Martelo",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 1.5
+  },
+  "1bWsSyoS7G0tVx3r": {
+    "name": "Tocha",
+    "page": "150",
+    "cost": "1cp",
+    "kg": 0.5
+  },
+  "1dUPXunE4upkEUP6": {
+    "name": "Ferramentas/Suprimentos de Cervejeiro",
+    "page": "154",
+    "cost": "20gp",
+    "kg": 4.5
+  },
+  "2J0mvuVsDVKy23iA": {
+    "name": "Machadinha",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "slashing",
+    "properties": [
+      "lgt",
+      "thr"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "cost": "5gp",
+    "kg": 1.0
+  },
+  "2Og87ZhuLQK7ZQa4": {
+    "name": "Lira",
+    "page": "154",
+    "cost": "30gp",
+    "kg": 1.0
+  },
+  "2PYxYW3Rh9mO6khc": {
+    "name": "Kit de Fabricante de Veneno",
+    "page": "154",
+    "cost": "50gp",
+    "kg": 1.0
+  },
+  "2ac2OLjjr8qBzcUW": {
+    "name": "Funda",
+    "page": "149",
+    "weapon": "simpleR",
+    "damage": "1d4",
+    "damageType": "bludgeoning",
+    "properties": [
+      "amm"
+    ],
+    "range": [
+      9.0,
+      36.0
+    ],
+    "cost": "1sp",
+    "kg": 0.0
+  },
+  "2ccGNSiSAdEC8CZu": {
+    "name": "Mapa da Cidade onde Cresceu",
+    "page": "137",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "31SfbcyCJG7CowA5": {
+    "name": "Algodão",
+    "page": "157",
+    "cost": "5sp",
+    "note": "Preço por 1 m². Peso ausente na tabela."
+  },
+  "38eZFJujUZovYTi7": {
+    "name": "Prata",
+    "page": "157",
+    "cost": "5gp",
+    "kg": 0.5
+  },
+  "39TX9j1OjF1CgT9l": {
+    "name": "Besta de Mão",
+    "page": "149",
+    "weapon": "martialR",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "amm",
+      "lgt",
+      "lod"
+    ],
+    "range": [
+      9.0,
+      36.0
+    ],
+    "cost": "75gp",
+    "kg": 1.5
+  },
+  "3OEjMfXlFlLUN35G": {
+    "name": "Lembrança de um Admirador",
+    "page": "129",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "3mM1K58tExz7pZXk": {
+    "name": "Giz",
+    "page": "150",
+    "cost": "1cp",
+    "kg": 0.0
+  },
+  "3vgHvPdAh5Onua32": {
+    "name": "Corda de Cânhamo (15 m)",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 5.0
+  },
+  "46m9BlisZxFTjqoo": {
+    "name": "Sal",
+    "page": "157",
+    "cost": "5sp",
+    "kg": 0.5
+  },
+  "4EAFyUbUjn9h9KXZ": {
+    "name": "Saquinho de Areia",
+    "page": "151",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "4TIlLtDcTAMnrayT": {
+    "name": "Veneno Básico (frasco)",
+    "page": "150",
+    "cost": "100gp",
+    "kg": 0.0
+  },
+  "4TbGkkdpvIxkAVbR": {
+    "name": "Maça Estrela",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d8",
+    "damageType": "piercing",
+    "properties": [],
+    "cost": "15gp",
+    "kg": 2.0
+  },
+  "5MGYAmmylhQGo7Hy": {
+    "name": "Estrepes (saco)",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 1.0
+  },
+  "5Nh4nItbGsKro3SH": {
+    "name": "Túnica",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 2.0
+  },
+  "5W5yp35HwlICbMFU": {
+    "name": "Conjunto de jogo de Três Dragões",
+    "page": "154",
+    "cost": "1gp",
+    "kg": 0.0
+  },
+  "5gEAveDf8h31swpI": {
+    "name": "Tridente",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "thr",
+      "ver"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "versatile": "1d8",
+    "cost": "5gp",
+    "kg": 2.0
+  },
+  "63Zf01NOVWjxZ7jG": {
+    "name": "Malho",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "2d6",
+    "damageType": "bludgeoning",
+    "properties": [
+      "hvy",
+      "two"
+    ],
+    "cost": "10gp",
+    "kg": 5.0
+  },
+  "6NCVXkTqU5nITKzP": {
+    "name": "Kit de Curandeiro",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 1.5
+  },
+  "6SVCreUImQvuYJQc": {
+    "name": "Livro",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 2.5
+  },
+  "6qe6vaPOdjjwU6kJ": {
+    "name": "Rapieira",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d8",
+    "damageType": "piercing",
+    "properties": [
+      "fin"
+    ],
+    "cost": "25gp",
+    "kg": 1.0
+  },
+  "6rTrLqqsbgtsqJSF": {
+    "name": "Ferramentas de Tecelão",
+    "page": "154",
+    "cost": "1gp",
+    "kg": 2.5
+  },
+  "7jpQn8at7NhggRDI": {
+    "name": "Arpéu",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 2.0
+  },
+  "7wJVqWE8MToT5SII": {
+    "name": "Cota de Malha",
+    "page": "145",
+    "armor": "heavy",
+    "ac": 16,
+    "strength": 13,
+    "stealth": true,
+    "cost": "75gp",
+    "kg": 27.0,
+    "art": {
+      "id": "phbarmChainMail0",
+      "path": "icons/equipment/chest/breastplate-metal-scaled-grey.webp"
+    }
+  },
+  "8RqYpp7KqCT3ZqlA": {
+    "name": "Paramento Litúrgico (Vestimentas)",
+    "page": "127",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "8gRcHO7gbiQMylpI": {
+    "name": "Picareta de Mineiro",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 5.0
+  },
+  "8owNfnFeQavZIF4w": {
+    "name": "Grilhões/Algemas",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 3.0
+  },
+  "8unsIrR3LozFrNHB": {
+    "name": "Mangual",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "properties": [],
+    "cost": "10gp",
+    "kg": 1.0
+  },
+  "9HsYsC8wqtY0ogml": {
+    "name": "Ácido (frasco)",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 0.5
+  },
+  "9PONneE0gfp9HNLA": {
+    "name": "Porco",
+    "page": "157",
+    "cost": "3gp",
+    "note": "Preço por animal. Peso ausente na tabela."
+  },
+  "9RBNierhEQ6ACoox": {
+    "name": "Kit de Disfarce",
+    "page": "154",
+    "cost": "25gp",
+    "kg": 1.5
+  },
+  "9WVv9vR8J7wuiqFB": {
+    "name": "Adaga",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d4",
+    "damageType": "piercing",
+    "properties": [
+      "fin",
+      "lgt",
+      "thr"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "cost": "2gp",
+    "kg": 0.5
+  },
+  "9i8DxqtyBxmPIM0m": {
+    "name": "Ferramentas de Ladrão",
+    "page": "154",
+    "cost": "25gp",
+    "kg": 0.5
+  },
+  "9xRK8kuVg42Xysc6": {
+    "name": "Trigo",
+    "page": "157",
+    "cost": "1cp",
+    "kg": 0.5
+  },
+  "A1YCUEuQ63d8lcfS": {
+    "name": "Fogo Alquímico (frasco)",
+    "page": "150",
+    "cost": "50gp",
+    "kg": 0.5
+  },
+  "A7w3Iq76fb35cspV": {
+    "name": "Água Benta (frasco)",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 0.5
+  },
+  "A8QmTMXTNvOgvVnK": {
+    "name": "Cota de Talas",
+    "page": "145",
+    "armor": "heavy",
+    "ac": 17,
+    "strength": 15,
+    "stealth": true,
+    "cost": "200gp",
+    "kg": 30.0
+  },
+  "AEFF2jIUy9Z4H6Yn": {
+    "name": "Linho",
+    "page": "157",
+    "cost": "5gp",
+    "note": "Preço por 1 m². Peso ausente na tabela."
+  },
+  "AqpoEJ6HWYduvMpU": {
+    "name": "Gengibre",
+    "page": "157",
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "B1L5ZE5GSerp1eGB": {
+    "name": "Ferramentas de Vidraceiro",
+    "page": "154",
+    "cost": "30gp",
+    "kg": 2.5
+  },
+  "B7dqL5k1v93ofU95": {
+    "name": "Bala de Funda",
+    "page": "150",
+    "batch": 20,
+    "cost": "4cp",
+    "kg": 0.75
+  },
+  "B9FRqgYOfarSsZWX": {
+    "name": "Azagaia",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "thr"
+    ],
+    "range": [
+      9.0,
+      36.0
+    ],
+    "cost": "5sp",
+    "kg": 1.0
+  },
+  "BPXZ11M5sDgYiVm4": {
+    "name": "Arco Curto",
+    "page": "149",
+    "weapon": "simpleR",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "amm",
+      "two"
+    ],
+    "range": [
+      24.0,
+      96.0
+    ],
+    "cost": "25gp",
+    "kg": 1.0,
+    "art": {
+      "id": "phbwepShortbow00",
+      "path": "icons/weapons/bows/shortbow-leather.webp"
+    }
+  },
+  "Bs5l2JL2e0tVddgi": {
+    "name": "Platina",
+    "page": "157",
+    "cost": "500gp",
+    "kg": 0.5
+  },
+  "C1mrzZBSisxJWqE4": {
+    "name": "Espelho de Aço",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 0.25
+  },
+  "C5HncGNCXiaQ4Qxk": {
+    "name": "Pergaminhos de Estudo",
+    "page": "133",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "CAq0uw9eqItxXdWM": {
+    "name": "Machadinha",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "slashing",
+    "properties": [
+      "lgt",
+      "thr"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "cost": "5gp",
+    "kg": 1.0
+  },
+  "CB6cdy582oG6SRCE": {
+    "name": "Kit de Refeição",
+    "page": "150",
+    "cost": "2sp",
+    "kg": 0.5
+  },
+  "CJHjQiWQ2OMaPtQe": {
+    "name": "Varinha de Teixo",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 0.5
+  },
+  "CZRhB3pt9FvUeZSo": {
+    "name": "Armadura de Placas Parcial",
+    "page": "145",
+    "armor": "medium",
+    "ac": 15,
+    "strength": 0,
+    "stealth": true,
+    "cost": "750gp",
+    "kg": 20.0
+  },
+  "CbR28HIr339Rpvz6": {
+    "name": "Barril",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 30.0
+  },
+  "CjB0pYMTfqI88JRw": {
+    "name": "Dardo",
+    "page": "149",
+    "weapon": "simpleR",
+    "damage": "1d4",
+    "damageType": "piercing",
+    "properties": [
+      "fin",
+      "thr"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "cost": "5cp",
+    "kg": 0.15
+  },
+  "CxrtVwzVu1EnTW4o": {
+    "name": "Sino",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.0
+  },
+  "D4ipgmHuY2IAOntz": {
+    "name": "Tridente",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "thr",
+      "ver"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "versatile": "1d8",
+    "cost": "5gp",
+    "kg": 2.0
+  },
+  "D580LmM5uFz7gnBD": {
+    "name": "Frango",
+    "page": "157",
+    "cost": "2cp",
+    "note": "Preço por animal. Peso ausente na tabela."
+  },
+  "DpclZEHgoJOLbzjv": {
+    "name": "Armadura Acolchoada",
+    "page": "145",
+    "armor": "light",
+    "ac": 11,
+    "strength": 0,
+    "stealth": true,
+    "cost": "5gp",
+    "kg": 4.0
+  },
+  "DwBAOhnHCzDRfWXS": {
+    "name": "Luneta",
+    "page": "150",
+    "cost": "1000gp",
+    "kg": 0.5
+  },
+  "E0Fa9gdj64ek7LmL": {
+    "name": "Lanterna",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 0.5
+  },
+  "EImw5K1TFNenwJFr": {
+    "name": "Ampulheta",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 0.5
+  },
+  "EKVhHDmoN8jwy1OS": {
+    "name": "Faquinha",
+    "page": "137",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "ELjg9uWb20VUZW8O": {
+    "name": "Suprimentos de Alquimista",
+    "page": "154",
+    "cost": "50gp",
+    "kg": 4.0
+  },
+  "Efmvr0U6StWR8j9y": {
+    "name": "Lança de Montaria",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d12",
+    "damageType": "piercing",
+    "properties": [
+      "rch",
+      "spc"
+    ],
+    "cost": "10gp",
+    "kg": 3.0
+  },
+  "FADKWmk8WVsHkq0O": {
+    "name": "Ferramentas de Ferreiro",
+    "page": "154",
+    "cost": "20gp",
+    "kg": 4.0
+  },
+  "FByLIedYPMVxT1PA": {
+    "name": "Pimenta",
+    "page": "157",
+    "cost": "2gp",
+    "kg": 0.5
+  },
+  "GfYxyHQc3l4wAfxD": {
+    "name": "Totem",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.0
+  },
+  "GoYT1yvAxzN8sdm3": {
+    "name": "Emblema",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 0.0
+  },
+  "HFE0S6asqL0POFt3": {
+    "name": "Óleo (frasco 500ml)",
+    "page": "150",
+    "cost": "1sp",
+    "kg": 0.5
+  },
+  "HGkgPBks9JqfzI9Z": {
+    "name": "Ferramentas/Suprimentos de Pintor",
+    "page": "154",
+    "cost": "10gp",
+    "kg": 2.5
+  },
+  "HoEsdxG9nTCY8TGS": {
+    "name": "Lona",
+    "page": "157",
+    "cost": "1sp",
+    "note": "Preço por 1 m². Peso ausente na tabela."
+  },
+  "ItDLj8swGVcK1GCE": {
+    "name": "Bilhas/Esferas de Metal (saco)",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 1.0
+  },
+  "IuV3yRIoFgUHdUyz": {
+    "name": "Lanterna Coberta",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 1.0
+  },
+  "Jh6ljDBkmHQ3ZfFS": {
+    "name": "Oboé",
+    "page": "154",
+    "cost": "2gp",
+    "kg": 0.5
+  },
+  "Jj15qwFReRTEV9JC": {
+    "name": "Azagaia",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "thr"
+    ],
+    "range": [
+      9.0,
+      36.0
+    ],
+    "cost": "5sp",
+    "kg": 1.0
+  },
+  "Jq2ETRq6WOEyyZPi": {
+    "name": "Caneca",
+    "page": "150",
+    "cost": "2cp",
+    "kg": 0.5
+  },
+  "K0yjSbfdqovs5iyD": {
+    "name": "Carta de Apresentação da Guilda",
+    "page": "128",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "KUtNjwJHkX3h1FYO": {
+    "name": "Faquinha",
+    "page": "151",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "KkwBitb9q5HhXOxz": {
+    "name": "Arpéu",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 2.0
+  },
+  "LZKN88ntKF3eRERT": {
+    "name": "Chicote",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d4",
+    "damageType": "slashing",
+    "properties": [
+      "fin",
+      "rch"
+    ],
+    "cost": "2gp",
+    "kg": 1.5
+  },
+  "LZjBvu1k7RtfLJno": {
+    "name": "Glaive",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d10",
+    "damageType": "slashing",
+    "properties": [
+      "hvy",
+      "rch",
+      "two"
+    ],
+    "cost": "20gp",
+    "kg": 3.0
+  },
+  "LeN2bMdwgaqsPTbc": {
+    "name": "Roupas de Viagem",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 2.0
+  },
+  "LqFT6e5mD5ImWP8r": {
+    "name": "Lança Longa",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d10",
+    "damageType": "piercing",
+    "properties": [
+      "hvy",
+      "rch",
+      "two"
+    ],
+    "cost": "5gp",
+    "kg": 9.0
+  },
+  "LqUxouIIE8drVCUh": {
+    "name": "Incensário",
+    "page": "151",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "LxExJhjiDzqtLAmj": {
+    "name": "Armadilha de Caça",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 12.5
+  },
+  "M4swXAFDXQ1qa3NK": {
+    "name": "Roupas Finas",
+    "page": "150",
+    "cost": "15gp",
+    "kg": 3.0
+  },
+  "M8myjQBHIFn1N9vb": {
+    "name": "Lembrança dos Pais",
+    "page": "137",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "M8trnRl6iC3J72rl": {
+    "name": "Martelo de Guerra",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "properties": [
+      "ver"
+    ],
+    "versatile": "1d10",
+    "cost": "15gp",
+    "kg": 1.0
+  },
+  "MuwFKEVXJjA3E854": {
+    "name": "Lança",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "thr",
+      "ver"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "versatile": "1d8",
+    "cost": "1gp",
+    "kg": 1.5
+  },
+  "MxBDFICQmz44AQSN": {
+    "name": "Relicário",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 1.0
+  },
+  "NOMEXKPuzmBYq4vF": {
+    "name": "Ferramentas de Entalhador",
+    "page": "154",
+    "cost": "1gp",
+    "kg": 2.5
+  },
+  "NY2ES115zEPUU5IC": {
+    "name": "Panela de Ferro",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 5.0
+  },
+  "NfX7hK33VCJkXd5p": {
+    "name": "Boi",
+    "page": "157",
+    "cost": "15gp",
+    "note": "Preço por animal. Peso ausente na tabela."
+  },
+  "NpLD2nP9ESF3g4y4": {
+    "name": "Corrente (3 m)",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 5.0
+  },
+  "OEeReDo9F8tzaMxy": {
+    "name": "Cobertor",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 1.5
+  },
+  "OXK8vwpsy1GGHAFd": {
+    "name": "Rede",
+    "page": "149",
+    "weapon": "martialR",
+    "damage": "-",
+    "damageType": "",
+    "properties": [
+      "spc",
+      "thr"
+    ],
+    "range": [
+      1.5,
+      4.5
+    ],
+    "cost": "1gp",
+    "kg": 1.5
+  },
+  "PSEl5jEF5oWf1JxE": {
+    "name": "Flauta de Pan",
+    "page": "154",
+    "cost": "12gp",
+    "kg": 1.0
+  },
+  "PfDaYcv0CiyN3tg6": {
+    "name": "Espada Grande",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "2d6",
+    "damageType": "slashing",
+    "properties": [
+      "hvy",
+      "two"
+    ],
+    "cost": "50gp",
+    "kg": 3.0
+  },
+  "QGp5Y04dX82VdJ5u": {
+    "name": "Pergaminho",
+    "page": "150",
+    "cost": "1sp",
+    "kg": 0.0
+  },
+  "R7ajrHCHgYzUcEdn": {
+    "name": "Estojo de Virotes de Besta",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "RBgAJl4JdMGjhHcn": {
+    "name": "Bordão/Bastão",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "bludgeoning",
+    "properties": [
+      "ver"
+    ],
+    "versatile": "1d8",
+    "cost": "2sp",
+    "kg": 2.0
+  },
+  "RDVlLWnzQA3m6ShI": {
+    "name": "Espada Curta",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "fin",
+      "lgt"
+    ],
+    "cost": "10gp",
+    "kg": 1.0
+  },
+  "RO1AXDQkWBTI4CDr": {
+    "name": "Lupa",
+    "page": "150",
+    "cost": "100gp",
+    "kg": 0.0
+  },
+  "RpY21MVc2oqH80Ev": {
+    "name": "Saltério/Xilofone",
+    "page": "154",
+    "cost": "25gp",
+    "kg": 5.0
+  },
+  "S2QgQIVi5JfnXk1G": {
+    "name": "Baú",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 12.5
+  },
+  "SkASb6a5ePo0uz2D": {
+    "name": "Roda de Oração",
+    "page": "127",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "Smc4mIEfh3Nnc9k3": {
+    "name": "Poção de Cura",
+    "page": "150",
+    "cost": "50gp",
+    "kg": 0.25
+  },
+  "TJLPhWjDP5XGI0g1": {
+    "name": "Caixa de Doações/Esmolas",
+    "page": "151",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "TMaq4Oo9kfK23HdD": {
+    "name": "Lanterna Foca-facho",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 1.0
+  },
+  "TN5gnFMBVjlwl3ir": {
+    "name": "Livro de Magia/Grimório",
+    "page": "150",
+    "cost": "50gp",
+    "kg": 1.5
+  },
+  "TqaycGM5owIO8IKZ": {
+    "name": "Apito Sinalizador",
+    "page": "150",
+    "cost": "5cp",
+    "kg": 0.0
+  },
+  "UDoPiU6mlQqr9hC4": {
+    "name": "Garrafa de Vidro",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 1.0
+  },
+  "UEezAx4tL8cWyrbg": {
+    "name": "Pedra de Amolar",
+    "page": "150",
+    "cost": "1cp",
+    "kg": 0.5
+  },
+  "UHWywR61PxvLIMBy": {
+    "name": "Cristal",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 0.5
+  },
+  "UYlBMhF6YRH8J6eo": {
+    "name": "Ábaco",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 1.0
+  },
+  "UfthTvghIdJgv2wt": {
+    "name": "Gibão de Peles",
+    "page": "145",
+    "armor": "medium",
+    "ac": 12,
+    "strength": 0,
+    "stealth": false,
+    "cost": "10gp",
+    "kg": 6.0
+  },
+  "UgZI97wvjhW0SRSt": {
+    "name": "Trombeta",
+    "page": "154",
+    "cost": "3gp",
+    "kg": 1.0
+  },
+  "UqKA2SOfMgUo3Eqs": {
+    "name": "Vara",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 1.0
+  },
+  "UwBROraSfmfeRV9p": {
+    "name": "Espada Longa",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d8",
+    "damageType": "slashing",
+    "properties": [
+      "ver"
+    ],
+    "versatile": "1d10",
+    "cost": "15gp",
+    "kg": 1.5
+  },
+  "VVaNPAoLobdUdoAy": {
+    "name": "Açafrão",
+    "page": "157",
+    "cost": "15gp",
+    "kg": 0.5
+  },
+  "WDlSu7RyKyE6iYSX": {
+    "name": "Ração",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 1.0
+  },
+  "WbZSPQtBPgfYqN8x": {
+    "name": "Virote de Besta",
+    "page": "150",
+    "batch": 20,
+    "cost": "1gp",
+    "kg": 0.75
+  },
+  "XB10VM2pHRjCs2om": {
+    "name": "Ferramentas de Funileiro/Lanterneiro",
+    "page": "154",
+    "cost": "50gp",
+    "kg": 5.0
+  },
+  "XWujQeG3dHL8rrCB": {
+    "name": "Bode",
+    "page": "157",
+    "cost": "1gp",
+    "note": "Preço por animal. Peso ausente na tabela."
+  },
+  "Xeoh4ghemLclyuV5": {
+    "name": "Antitoxina (pote)",
+    "page": "150",
+    "cost": "50gp",
+    "kg": 0.0
+  },
+  "YCvVfjRX1gRjYuQW": {
+    "name": "Mochila",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 2.5
+  },
+  "YJTuCpHGZbpeBscO": {
+    "name": "Cajado de Madeira",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 2.0
+  },
+  "YwxhBrnSssyUwvJE": {
+    "name": "Kit de Falsificação",
+    "page": "154",
+    "cost": "15gp",
+    "kg": 2.5
+  },
+  "Z9SfVSHGKaSXzSqW": {
+    "name": "Pitão",
+    "page": "150",
+    "cost": "5cp",
+    "kg": 0.125
+  },
+  "ZL0sOIRbM3igKVK6": {
+    "name": "Trinket",
+    "page": "160–161",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "ZWOVfxbccREZ1Lch": {
+    "name": "Ácido (frasco)",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 0.5
+  },
+  "Zeb9wEnr258Sqdn5": {
+    "name": "Tenda (para 2 pessoas)",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 10.0
+  },
+  "ZnECGznGtzHRDizF": {
+    "name": "Armadura de Couro",
+    "page": "145",
+    "armor": "light",
+    "ac": 11,
+    "strength": 0,
+    "stealth": false,
+    "cost": "10gp",
+    "kg": 5.0,
+    "art": {
+      "id": "phbarmLeatherArm",
+      "path": "icons/equipment/chest/breastplate-scale-leather.webp"
+    }
+  },
+  "Zwim4Jao88g8hT2U": {
+    "name": "Caneca",
+    "page": "150",
+    "cost": "2cp",
+    "kg": 0.5
+  },
+  "aP2PPhQZBRyS4U4W": {
+    "name": "Ferramentas de Coureiro",
+    "page": "154",
+    "cost": "5gp",
+    "kg": 2.5
+  },
+  "aS5BFHyK3qNP4T7y": {
+    "name": "Aljava",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "au9dSNSiPddTjoty": {
+    "name": "Suprimentos de Calígrafo",
+    "page": "154",
+    "cost": "10gp",
+    "kg": 2.5
+  },
+  "b58VeJhpOLW9sUvb": {
+    "name": "Pá",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 2.5
+  },
+  "b8qhzamQJQqTmTyA": {
+    "name": "Incenso em Blocos",
+    "page": "151",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "bnJrbqHvDAhgUzI2": {
+    "name": "Baralho",
+    "page": "154",
+    "cost": "5sp",
+    "kg": 0.0
+  },
+  "bqqQzWI9UvVB1IKr": {
+    "name": "Armadura de Couro Batido",
+    "page": "145",
+    "armor": "light",
+    "ac": 12,
+    "strength": 0,
+    "stealth": false,
+    "cost": "45gp",
+    "kg": 7.0,
+    "art": {
+      "id": "phbarmStuddedLea",
+      "path": "icons/equipment/chest/breastplate-rivited-red.webp"
+    }
+  },
+  "c1r4mmoX7LLgZ7zs": {
+    "name": "Rede",
+    "page": "149",
+    "weapon": "martialR",
+    "damage": "-",
+    "damageType": "",
+    "properties": [
+      "spc",
+      "thr"
+    ],
+    "range": [
+      1.5,
+      4.5
+    ],
+    "cost": "1gp",
+    "kg": 1.5
+  },
+  "cd1PDR2TnGpJVAOg": {
+    "name": "Tinta (frasco 30ml)",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 0.0
+  },
+  "cfoixTUGDJSMbHaQ": {
+    "name": "Ferramentas de Navegador",
+    "page": "154",
+    "cost": "25gp",
+    "kg": 1.0
+  },
+  "ciBmrCeHS2zCcJbi": {
+    "name": "Cantil/Moringa",
+    "page": "150",
+    "cost": "2sp",
+    "kg": 2.5
+  },
+  "ct60V5DxFhSLDa3R": {
+    "name": "Estojo de Mapa ou Pergaminho",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "d2AUWOH5kCJqQUOL": {
+    "name": "Tambor",
+    "page": "154",
+    "cost": "6gp",
+    "kg": 1.5
+  },
+  "dDAomn1bLaQfOG4q": {
+    "name": "Clava",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d4",
+    "damageType": "bludgeoning",
+    "properties": [
+      "lgt"
+    ],
+    "cost": "1sp",
+    "kg": 1.0
+  },
+  "dFoB0TqcQ3aFshIH": {
+    "name": "Papel",
+    "page": "150",
+    "cost": "2sp",
+    "kg": 0.0
+  },
+  "dXI0BKCUN6fY9Jq7": {
+    "name": "Varinha",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 0.5
+  },
+  "dp9egkw16MoGLfjc": {
+    "name": "Óleo (frasco 500ml)",
+    "page": "150",
+    "cost": "1sp",
+    "kg": 0.5
+  },
+  "e8hPePOGchBJMUhM": {
+    "name": "Ramo de Visco",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.0
+  },
+  "eCfyaZEqxj8RF0ZF": {
+    "name": "Equipamento de Pesca",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 2.0
+  },
+  "eIWTFvuB5JiS2QBy": {
+    "name": "Vaca",
+    "page": "157",
+    "cost": "10gp",
+    "note": "Preço por animal. Peso ausente na tabela."
+  },
+  "eVNGgE1SaTr8e5oW": {
+    "name": "Arco Longo",
+    "page": "149",
+    "weapon": "martialR",
+    "damage": "1d8",
+    "damageType": "piercing",
+    "properties": [
+      "amm",
+      "hvy",
+      "two"
+    ],
+    "range": [
+      45.0,
+      180.0
+    ],
+    "cost": "50gp",
+    "kg": 1.0
+  },
+  "elEAvXh4l5lJcJIc": {
+    "name": "Cravo",
+    "page": "157",
+    "cost": "3gp",
+    "kg": 0.5
+  },
+  "esSKr52V9DRxzbCB": {
+    "name": "Orbe",
+    "page": "150",
+    "cost": "20gp",
+    "kg": 1.5
+  },
+  "euyjJKpG4rZo1Pcp": {
+    "name": "Ração",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 1.0
+  },
+  "f1pqG2hDkd9vAuQ4": {
+    "name": "Amuleto",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 0.5
+  },
+  "feLq7MsJTwtcvS2a": {
+    "name": "Caixa para Fogo",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 0.5
+  },
+  "fzYTOFe9Dct9jfH1": {
+    "name": "Equipamento de Pesca",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 2.0
+  },
+  "g961ll4ivGO1N5wj": {
+    "name": "Gaita de Foles",
+    "page": "154",
+    "cost": "30gp",
+    "kg": 3.0
+  },
+  "gFjoLcanrHMYjYB6": {
+    "name": "Foice",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d4",
+    "damageType": "slashing",
+    "properties": [
+      "lgt"
+    ],
+    "cost": "1gp",
+    "kg": 1.0
+  },
+  "ghuJj50vbaEOI7au": {
+    "name": "Ataque Desarmado",
+    "page": "195",
+    "note": "Ataque desarmado normal. 1 + modificador de Força."
+  },
+  "gvg4xxivJQLomoD8": {
+    "name": "Flauta",
+    "page": "154",
+    "cost": "2gp",
+    "kg": 0.5
+  },
+  "hbo0jsmxpsnC05k6": {
+    "name": "Clava Grande",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d8",
+    "damageType": "bludgeoning",
+    "properties": [
+      "two"
+    ],
+    "cost": "2sp",
+    "kg": 5.0
+  },
+  "hgSBGslut9T6KJYl": {
+    "name": "Roupa de Ladrão",
+    "page": "132, 150",
+    "note": "Conjunto escuro de roupas comuns do antecedente Criminoso.",
+    "cost": "5sp",
+    "kg": 1.5
+  },
+  "iQJHxFk7moQf74rS": {
+    "name": "Varetas de Incenso",
+    "page": "127",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "iQl5JUCyZ5DGvMEI": {
+    "name": "Seda",
+    "page": "157",
+    "cost": "10gp",
+    "note": "Preço por 1 m². Peso ausente na tabela."
+  },
+  "ip8uFyzDDAOdvXLN": {
+    "name": "Sabão",
+    "page": "150",
+    "cost": "2cp",
+    "kg": 0.0
+  },
+  "j6haGs9bYqtoKDmZ": {
+    "name": "Martelo Leve",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d4",
+    "damageType": "bludgeoning",
+    "properties": [
+      "lgt",
+      "thr"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "cost": "2gp",
+    "kg": 1.0,
+    "art": {
+      "id": "phbwepLightHamme",
+      "path": "icons/weapons/hammers/shorthammer-double-stone-engraved.webp"
+    }
+  },
+  "jQrvbMLLEj8OLpp0": {
+    "name": "Pote",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.0,
+    "note": "O frasco pequeno de 150 ml é o Vial do SRD. O recipiente de 500 ml foi mantido separado."
+  },
+  "jcHZp6P81Mk1GzoA": {
+    "name": "Estacas de Ferro",
+    "page": "150",
+    "batch": 10,
+    "cost": "1gp",
+    "kg": 2.5
+  },
+  "jjfWj3ylWfCTTi7R": {
+    "name": "Unarmed Strike (Monk)",
+    "page": "108–109",
+    "note": "Artes Marciais. Dado inicial 1d4, progressão manual."
+  },
+  "k3t7a7lgvNILfilg": {
+    "name": "Zarabatana",
+    "page": "149",
+    "weapon": "martialR",
+    "damage": "1",
+    "damageType": "piercing",
+    "properties": [
+      "amm",
+      "lod"
+    ],
+    "range": [
+      4.5,
+      30.0
+    ],
+    "cost": "10gp",
+    "kg": 0.5
+  },
+  "kJ1bdmPEdk6zJ8Jn": {
+    "name": "Armadilha de Caça",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 12.5
+  },
+  "kWFP0JFZB2CGnjSQ": {
+    "name": "Ouro",
+    "page": "157",
+    "cost": "50gp",
+    "kg": 0.5
+  },
+  "knI0q1WPAUsnWsV9": {
+    "name": "Frasco",
+    "page": "153",
+    "note": "Frasco extra de 500 ml do SRD. O frasco de 150 ml do livro corresponde ao outro registro, antes chamado Pote."
+  },
+  "l8GgwKFHNbQrAOJT": {
+    "name": "Marreta",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 5.0
+  },
+  "lO8HIIs0suGawpM2": {
+    "name": "Caneta Tinteiro (Pena)",
+    "page": "150",
+    "cost": "2cp",
+    "kg": 0.0
+  },
+  "ldpklDpoqWPN9giR": {
+    "name": "Cadeado",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 0.5
+  },
+  "ltqiStvMzGYZnlr0": {
+    "name": "Flecha",
+    "page": "150",
+    "batch": 20,
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "m0dKfIW7lywijV9l": {
+    "name": "Ferramentas/Utensílios de Cuzinheiro",
+    "page": "154",
+    "cost": "1gp",
+    "kg": 4.0
+  },
+  "m6JmFHRhERpmyps7": {
+    "name": "Lorica de Escamas",
+    "page": "145",
+    "armor": "medium",
+    "ac": 14,
+    "strength": 0,
+    "stealth": true,
+    "cost": "50gp",
+    "kg": 22.0
+  },
+  "mCHm4VPRyGJk1dvQ": {
+    "name": "Água Benta (frasco)",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 0.5
+  },
+  "mhmvXxLgCEtiq9o9": {
+    "name": "Escada (3 m)",
+    "page": "150",
+    "cost": "1sp",
+    "kg": 12.5
+  },
+  "miSCA131NWr3kA8G": {
+    "name": "Ferramentas de Sapateiro",
+    "page": "154",
+    "cost": "5gp",
+    "kg": 2.5
+  },
+  "mxdtPHjISNI94sDu": {
+    "name": "Algibeira (balas de funda/dardos de zarabatana)",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 0.5
+  },
+  "nExbz9TAeUv2lfFW": {
+    "name": "Saca",
+    "page": "150",
+    "cost": "1cp",
+    "kg": 0.25
+  },
+  "nVDxIIVNK2snAV3X": {
+    "name": "Ferramentas de Carpinteiro",
+    "page": "154",
+    "cost": "8gp",
+    "kg": 3.0
+  },
+  "ok320Jz8lt0Cd7cz": {
+    "name": "Canela",
+    "page": "157",
+    "cost": "2gp",
+    "kg": 0.5
+  },
+  "pJo4pqSxCyqfIdgE": {
+    "name": "Lança",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "piercing",
+    "properties": [
+      "thr",
+      "ver"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "versatile": "1d8",
+    "cost": "1gp",
+    "kg": 1.5
+  },
+  "pKKHD6YFmgeaL5n4": {
+    "name": "Adaga",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d4",
+    "damageType": "piercing",
+    "properties": [
+      "fin",
+      "lgt",
+      "thr"
+    ],
+    "range": [
+      6.0,
+      18.0
+    ],
+    "cost": "2gp",
+    "kg": 0.5
+  },
+  "paivJzpWtbdYhb7r": {
+    "name": "Livro de Orações",
+    "page": "127",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "pfphzESn1NpWgrJg": {
+    "name": "Balde",
+    "page": "150",
+    "cost": "5cp",
+    "kg": 1.0
+  },
+  "pg7hYEIfSoBjN0X9": {
+    "name": "Bastão/Bordão",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "bludgeoning",
+    "properties": [
+      "ver"
+    ],
+    "versatile": "1d8",
+    "cost": "2sp",
+    "kg": 2.0
+  },
+  "pgaNsUibcPKkIH8Y": {
+    "name": "Anel de sinete",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 0.0
+  },
+  "ppMurHJPmhsxUMEl": {
+    "name": "Violino",
+    "page": "154",
+    "cost": "30gp",
+    "kg": 0.5
+  },
+  "pvqKH0Hv5k6kXFG3": {
+    "name": "Maça",
+    "page": "149",
+    "weapon": "simpleM",
+    "damage": "1d6",
+    "damageType": "bludgeoning",
+    "properties": [],
+    "cost": "5gp",
+    "kg": 2.0
+  },
+  "qApZzuoM9hhSGhon": {
+    "name": "Balança de Mercador",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 1.5
+  },
+  "qCem2MHofHpttE04": {
+    "name": "Conjunto de Dados",
+    "page": "154",
+    "cost": "1sp",
+    "kg": 0.0
+  },
+  "qTCmm5Clx6ztpwLr": {
+    "name": "Machado de Batalha",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d8",
+    "damageType": "slashing",
+    "properties": [
+      "ver"
+    ],
+    "versatile": "1d10",
+    "cost": "10gp",
+    "kg": 2.0
+  },
+  "qXETwqt2gbgdvMgU": {
+    "name": "Besta Leve",
+    "page": "149",
+    "weapon": "simpleR",
+    "damage": "1d8",
+    "damageType": "piercing",
+    "properties": [
+      "amm",
+      "lod",
+      "two"
+    ],
+    "range": [
+      24.0,
+      96.0
+    ],
+    "cost": "25gp",
+    "kg": 2.5
+  },
+  "qoC2rJLZxOw5IYDd": {
+    "name": "Conjunto de Xadrez de Dragão",
+    "page": "154",
+    "cost": "1gp",
+    "kg": 0.25
+  },
+  "qqi4D5l8MSa3eZTY": {
+    "name": "Troféu Animal",
+    "page": "134",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "rCDfu5o8RsXOm0sf": {
+    "name": "Aríete portátil",
+    "page": "150",
+    "cost": "4gp",
+    "kg": 16.0
+  },
+  "rSMWc5dcRmQzkhBp": {
+    "name": "Veneno Básico (frasco)",
+    "page": "150",
+    "cost": "100gp",
+    "kg": 0.0
+  },
+  "rfQVS96zhIrAYbg1": {
+    "name": "Cimitarra",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d6",
+    "damageType": "slashing",
+    "properties": [
+      "fin",
+      "lgt"
+    ],
+    "cost": "25gp",
+    "kg": 1.5
+  },
+  "rqJCmDV342P40SSB": {
+    "name": "Ferramentas de Oleiro",
+    "page": "154",
+    "cost": "10gp",
+    "kg": 1.5
+  },
+  "ruJYQosx6zB4TSkR": {
+    "name": "Farinha",
+    "page": "157",
+    "cost": "2cp",
+    "kg": 0.5
+  },
+  "s6298CWLSL3yUH6Q": {
+    "name": "Ferramentas de Trapaceiro",
+    "page": "131",
+    "note": "O livro não informa o preço nem o peso individual."
+  },
+  "snOFS0su9tMKIHMt": {
+    "name": "Ferramentas de Cartógrafo",
+    "page": "154",
+    "cost": "15gp",
+    "kg": 3.0
+  },
+  "ssTVoMv4D9FbGOC1": {
+    "name": "Estojo de Mapa ou Pergaminho",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "t46FV3lEx17wYKWb": {
+    "name": "Perfume (pote)",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 0.0
+  },
+  "tDnsGZtFnINcqiqs": {
+    "name": "Kit de Curandeiro",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 1.5
+  },
+  "tK9LXZEN77QJKySa": {
+    "name": "Peitoral Couraçado",
+    "page": "145",
+    "armor": "medium",
+    "ac": 14,
+    "strength": 0,
+    "stealth": false,
+    "cost": "400gp",
+    "kg": 10.0
+  },
+  "tY9vIgFoEj07m4vS": {
+    "name": "Bolsa de Componentes de Magia",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 1.0
+  },
+  "tbHEnVHAyROreBhT": {
+    "name": "Machado Grande",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d12",
+    "damageType": "slashing",
+    "properties": [
+      "hvy",
+      "two"
+    ],
+    "cost": "30gp",
+    "kg": 3.5
+  },
+  "tm2mqmWOucpUhJg8": {
+    "name": "Ferramentas de Joalheiro",
+    "page": "154",
+    "cost": "25gp",
+    "kg": 1.0
+  },
+  "tz2rY87Eb1fuKOx7": {
+    "name": "Fogo Alquímico (frasco)",
+    "page": "150",
+    "cost": "50gp",
+    "kg": 0.5
+  },
+  "v45H6LgNZZ19PRnM": {
+    "name": "Cesta",
+    "page": "150",
+    "cost": "4sp",
+    "kg": 1.0
+  },
+  "vDDiHo85OLVgODht": {
+    "name": "Cera de Lacre",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 0.0
+  },
+  "vW46eGkcFq7RxCvf": {
+    "name": "Armadura de Placas",
+    "page": "145",
+    "armor": "heavy",
+    "ac": 18,
+    "strength": 15,
+    "stealth": true,
+    "cost": "1500gp",
+    "kg": 32.0
+  },
+  "vn8NajqYZOYsfLZJ": {
+    "name": "Ferro",
+    "page": "157",
+    "cost": "1sp",
+    "kg": 0.5
+  },
+  "w1KodcFhFztM4gnV": {
+    "name": "Kit Herbalismo",
+    "page": "154",
+    "cost": "5gp",
+    "kg": 1.5
+  },
+  "w384CqIWpa9zZ39w": {
+    "name": "Pé de Cabra",
+    "page": "150",
+    "cost": "2gp",
+    "kg": 2.5
+  },
+  "wouYCOxuNKQvE7My": {
+    "name": "Cobre",
+    "page": "157",
+    "cost": "5sp",
+    "kg": 0.5
+  },
+  "wz6guDYZjXToTZ76": {
+    "name": "Picareta de Guerra",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d8",
+    "damageType": "piercing",
+    "properties": [],
+    "cost": "5gp",
+    "kg": 1.0
+  },
+  "x125oeQ4FyRhAWts": {
+    "name": "Corda de Seda (15 m)",
+    "page": "150",
+    "cost": "10gp",
+    "kg": 2.5
+  },
+  "x7ryC69S24sREHgH": {
+    "name": "Kit de Escalada",
+    "page": "150",
+    "cost": "25gp",
+    "kg": 6.0
+  },
+  "xZqSvMGbJ3ZIhVDY": {
+    "name": "Escudo",
+    "page": "145",
+    "armor": "shield",
+    "ac": 2,
+    "strength": 0,
+    "stealth": false,
+    "cost": "10gp",
+    "kg": 3.0
+  },
+  "xyXpJ2GGRxkOvm3Y": {
+    "name": "Fantasia",
+    "page": "150",
+    "cost": "5gp",
+    "kg": 2.0
+  },
+  "yDqs1N1uWxBJ3vmK": {
+    "name": "Algibeira",
+    "page": "150",
+    "cost": "5sp",
+    "kg": 0.5
+  },
+  "yIJLmN0EJ6PxfR1Q": {
+    "name": "Dardo de Zarabatana",
+    "page": "150",
+    "batch": 50,
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "yRfDXopL6FFyDpAn": {
+    "name": "Ovelha",
+    "page": "157",
+    "cost": "2gp",
+    "note": "Preço por animal. Peso ausente na tabela."
+  },
+  "yVRwAd2sheePggWu": {
+    "name": "Ferramentas de Pedreiro/Construtor",
+    "page": "154",
+    "cost": "10gp",
+    "kg": 4.0
+  },
+  "yt1ZOEwyoZjA6DF0": {
+    "name": "Aljava",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 0.5
+  },
+  "ywt6XoovxolWwRHW": {
+    "name": "Jarro/Ânfora",
+    "page": "150",
+    "cost": "2cp",
+    "kg": 2.0
+  },
+  "z5HuIqt3N5eHwt9s": {
+    "name": "Alaúde",
+    "page": "154",
+    "cost": "35gp",
+    "kg": 1.0
+  },
+  "z7pMUO123yK9Dq5r": {
+    "name": "Cota de Anéis",
+    "page": "145",
+    "armor": "heavy",
+    "ac": 14,
+    "strength": 0,
+    "stealth": true,
+    "cost": "30gp",
+    "kg": 20.0,
+    "art": {
+      "id": "phbarmRingMail00",
+      "path": "icons/equipment/chest/breastplate-banded-simple-leather-brown.webp"
+    }
+  },
+  "zv6dFxcE5sd3hCFs": {
+    "name": "Alabarda",
+    "page": "149",
+    "weapon": "martialM",
+    "damage": "1d10",
+    "damageType": "slashing",
+    "properties": [
+      "hvy",
+      "rch",
+      "two"
+    ],
+    "cost": "20gp",
+    "kg": 3.0
+  },
+  "jc5eRoldanaPolia": {
+    "name": "Roldana e Polias",
+    "page": "150",
+    "cost": "1gp",
+    "kg": 2.5,
+    "note": "A regra de elevação está na p. 153."
+  }
+}

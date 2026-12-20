@@ -1,51 +1,163 @@
 {
-  "name": "jogador-completao-5e",
+  "id": "jogador-completao-5e",
   "title": "Jogador Completão 5e",
-  "description": "Minha tentativa de implementar um compêndio completão do livro do jogaror de D&amp;D5e. Essa empreitada foi/está sendo feita por mim usando por base meu livro do jogador em portugês (tradução oficial Galápagos Jogos).",
-  "author": "LeoLonardo",
-  "authors": [],
+  "description": "Complemento em português para o SRD de D&D 5e (2014). Versão local em desenvolvimento.",
+  "version": "0.1.0-alpha.8",
+  "authors": [
+    {
+      "name": "LeoLonardo"
+    }
+  ],
   "url": "https://github.com/Tensaisenshi/jogador-completao-5e",
-  "readme": "https://github.com/Tensaisenshi/jogador-completao-5e/readme.md",
-  "flags": {},
-  "version": "0.0.4",
-  "minimumCoreVersion": "0.9.0",
-  "scripts": [],
-  "esmodules": [],
-  "styles": [],
-  "languages": [],
+  "compatibility": {
+    "minimum": "14.371",
+    "verified": "14.371"
+  },
   "packs": [
     {
       "name": "itens",
-      "label": "Itens",
-      "path": "packs/itens-jc5e.db",
-      "entity": "Item",
+      "label": "Itens Comuns",
+      "path": "packs/itens-jc5e",
       "type": "Item",
-      "private": false
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
     },
     {
       "name": "itens-magicos",
       "label": "Itens Mágicos",
-      "path": "packs/itens-magicos-jc5e.db",
-      "entity": "Item",
+      "path": "packs/itens-magicos-jc5e",
       "type": "Item",
-      "private": false
-    }
-  ],
-  "system": [],
-  "dependencies": [
-    {
-      "name": "compendium-folders",
-      "type": "module"
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
     },
     {
-      "name": "dnd5e",
-      "type": "system"
+      "name": "classes",
+      "label": "Classes",
+      "path": "packs/classes",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
+    },
+    {
+      "name": "subclasses",
+      "label": "Subclasses",
+      "path": "packs/subclasses",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
+    },
+    {
+      "name": "caracteristicas",
+      "label": "Características",
+      "path": "packs/caracteristicas",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
+    },
+    {
+      "name": "racas",
+      "label": "Raças e Sub-raças",
+      "path": "packs/racas",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
+    },
+    {
+      "name": "antecedentes",
+      "label": "Antecedentes",
+      "path": "packs/antecedentes",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
+    },
+    {
+      "name": "talentos",
+      "label": "Talentos",
+      "path": "packs/talentos",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
+    },
+    {
+      "name": "magias",
+      "label": "Magias",
+      "path": "packs/magias",
+      "type": "Item",
+      "system": "dnd5e",
+      "flags": {
+        "dnd5e": {
+          "rulesVersion": "legacy",
+          "sourceBook": "PHB 2014"
+        }
+      }
     }
   ],
-  "socket": false,
-  "manifest": "https://github.com/Tensaisenshi/jogador-completao-5e/releases/latest/download/module.json",
-  "download": "https://github.com/Tensaisenshi/jogador-completao-5e/releases/latest/download/module.zip",
-  "protected": false,
-  "coreTranslation": false,
-  "library": false
+  "packFolders": [
+    {
+      "name": "Jogador Completão 5e",
+      "sorting": "m",
+      "packs": [
+        "classes",
+        "subclasses",
+        "caracteristicas",
+        "racas",
+        "antecedentes",
+        "talentos",
+        "magias"
+      ],
+      "folders": [
+        {
+          "name": "Itens",
+          "sorting": "m",
+          "packs": [
+            "itens",
+            "itens-magicos"
+          ]
+        }
+      ]
+    }
+  ],
+  "esmodules": [
+    "scripts/pastas.mjs"
+  ]
 }

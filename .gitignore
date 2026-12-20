@@ -1,0 +1,13 @@
+*.pdf
+*.PDF
+*.zip
+/node_modules/
+/dist/
+/packs/
+/referencias/
+/private/
+*.log
+.env
+Thumbs.db
+__pycache__/
+*.pyc
